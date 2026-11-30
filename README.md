@@ -6,4 +6,4 @@ On Perlmutter, it seems to be there.
 
 On Debian-based Linux, you can probably do `apt install git-lfs`.
 
-On OSX, ... (somebody figure this out)
+On OSX, use homebrew to do `brew install git-lfs`.
